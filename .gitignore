@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches
+fetch_cache/
+company_finder_cache.db*
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Output
+*.csv
+
+# VSCode
+.vscode/
